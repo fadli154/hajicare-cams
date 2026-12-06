@@ -1,0 +1,80 @@
+{
+  "speakers": {
+    "CONCEPT_AKU": "SELF",
+    "CONCEPT_SAYA": "SELF",
+    "CONCEPT_KAMI": "GROUP_EXCL",
+    "CONCEPT_KITA": "GROUP_INCL",
+    "CONCEPT_DIA": "THIRD_PERSON"
+  },
+  "states": {
+    "CONCEPT_HAUS": "THIRSTY",
+    "CONCEPT_LELAH": "TIRED",
+    "CONCEPT_SAKIT": "SICK",
+    "CONCEPT_PUSING": "DIZZY",
+    "CONCEPT_SESAK": "SHORT_OF_BREATH",
+    "CONCEPT_SEHAT": "HEALTHY",
+    "CONCEPT_BAIK": "WELL",
+    "CONCEPT_SESAT": "LOST",
+    "CONCEPT_HILANG": "LOST",
+    "CONCEPT_TULI": "DEAF"
+  },
+  "actions": {
+    "CONCEPT_MINUM": "MINUM",
+    "CONCEPT_MAKAN": "MAKAN",
+    "CONCEPT_MANDI": "MANDI",
+    "CONCEPT_DUDUK": "DUDUK",
+    "CONCEPT_BERDIRI": "BERDIRI",
+    "CONCEPT_BANTU": "BANTU",
+    "CONCEPT_TUNGGU": "TUNGGU",
+    "CONCEPT_BERHENTI": "BERHENTI",
+    "CONCEPT_WUDHU": "WUDHU",
+    "CONCEPT_SHALAT": "SHALAT"
+  },
+  "objects": {
+    "CONCEPT_AIR": "AIR",
+    "CONCEPT_KOPI": "KOPI",
+    "CONCEPT_OBAT": "OBAT",
+    "CONCEPT_NAFAS": "NAFAS",
+    "CONCEPT_BUS": "BUS",
+    "CONCEPT_ARAH": "ARAH",
+    "CONCEPT_JALAN": "JALAN"
+  },
+  "locations": {
+    "CONCEPT_HOTEL": "HOTEL",
+    "CONCEPT_KAMAR": "KAMAR",
+    "CONCEPT_MASJID": "MASJID",
+    "CONCEPT_RUMAH": "RUMAH"
+  },
+  "actors": {
+    "CONCEPT_DOKTER": "DOKTER",
+    "CONCEPT_POLISI": "POLISI",
+    "CONCEPT_PENDAMPING": "PENDAMPING"
+  },
+  "interrogatives": {
+    "CONCEPT_DIMANA": "DIMANA",
+    "CONCEPT_KAPAN": "KAPAN",
+    "CONCEPT_KEMANA": "KEMANA",
+    "CONCEPT_BERAPA": "BERAPA",
+    "CONCEPT_SIAPA": "SIAPA",
+    "CONCEPT_APA": "APA",
+    "CONCEPT_MANA": "MANA"
+  },
+  "social": {
+    "CONCEPT_HALO": "HALO",
+    "CONCEPT_APA_KABAR": "APA_KABAR",
+    "CONCEPT_TERIMA_KASIH": "TERIMA_KASIH",
+    "CONCEPT_TERIMA": "TERIMA",
+    "CONCEPT_KASIH": "KASIH"
+  },
+  "urgency": {
+    "CONCEPT_DARURAT": "HIGH"
+  },
+  "polarity": {
+    "CONCEPT_TIDAK": "NEGATIVE",
+    "CONCEPT_YA": "AFFIRMATIVE"
+  },
+  "listeners": {
+    "CONCEPT_KAMU": "KAMU",
+    "CONCEPT_KALIAN": "KALIAN"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "dataset_version": "CAMS_Dataset_v4_Expanded",
+  "random_seed": 42,
+  "summary": {
+    "total_utterances": 1321,
+    "total_token_rows": 5676,
+    "total_context_variants": 5284,
+    "total_multilingual_targets": 3963,
+    "total_fingerspelling_records": 30,
+    "unique_concepts_covered": 85,
+    "total_official_concepts": 86,
+    "missing_concepts": [
+      "MINUM_OLD"
+    ],
+    "split_counts": {
+      "train": 898,
+      "test": 216,
+      "validation": 177,
+      "ambiguity_challenge": 18,
+      "compositional_challenge": 12
+    },
+    "length_tier_counts": {
+      "MEDIUM_4_5": 601,
+      "SHORT_2_3": 446,
+      "LONG_6_10": 258,
+      "SINGLE": 16
+    },
+    "intent_counts": {
+      "MEDICAL_EMERGENCY": 178,
+      "DAILY_NEED_REQUEST": 166,
+      "HEALTH_STATUS_REPORT": 160,
+      "WORSHIP_FACILITY_INQUIRY": 157,
+      "LOST_AND_NAVIGATION": 130,
+      "MEDICATION_REQUEST": 129,
+      "GREETING_AND_SOCIAL": 125,
+      "COMPANION_ASSISTANCE": 95,
+      "ACCOMMODATION_INQUIRY": 94,
+      "TRANSPORT_INQUIRY": 87
+    },
+    "pattern_family_leakage": 0
+  }
+}

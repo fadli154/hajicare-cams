@@ -1,0 +1,40 @@
+{
+  "dataset_version": "CAMS_Dataset_v4_Expanded (1321 utterances)",
+  "random_seed": 42,
+  "production_offline_flutter_model": {
+    "model_name": "LogisticRegression",
+    "artifact_file": "01 - Model Klasifikasi Colab/cams_v4_offline_weights_colab.json",
+    "model_type": "CAMS_v4_Full_TFIDF_LogisticRegression_C3",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "C": 2.0,
+    "class_weight": "balanced",
+    "vocabulary_size": 993,
+    "feature_condition": "C3_GLOSS_LOCATION_ROLE",
+    "safety_threshold": 0.3,
+    "val_macro_f1": 0.8443,
+    "test_accuracy": 0.9306,
+    "test_macro_f1": 0.9324,
+    "long_sequence_4_10_accuracy": 0.9313,
+    "latency_ms_colab": 0.0262
+  },
+  "validation_best_c3_model": {
+    "model_name": "LinearSVM (CalibratedClassifierCV cv=3)",
+    "artifact_file": "01 - Model Klasifikasi Colab/cams_v4_best_model_colab.joblib",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "C": 1.0,
+    "class_weight": "balanced",
+    "feature_condition": "C3_GLOSS_LOCATION_ROLE",
+    "val_macro_f1": 0.8568,
+    "test_accuracy": 0.9213,
+    "test_macro_f1": 0.9238,
+    "test_weighted_f1": 0.9197,
+    "long_sequence_4_10_accuracy": 0.9125,
+    "latency_ms_colab": 0.0431
+  }
+}

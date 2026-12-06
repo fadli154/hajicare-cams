@@ -1,0 +1,103 @@
+{
+  "system_name": "CAMS — Context-Aware Multilingual Sign Language Gloss-to-Text (HajiCare)",
+  "version": "4.0.0-full-colab",
+  "training_environment": "Google Colab (HajiCare_CAMS_v4_Colab_AutoSave_Drive.ipynb, scikit-learn 1.6.1, SEED=42)",
+  "dataset_summary": {
+    "total_utterances": 1321,
+    "total_token_rows": 5676,
+    "total_context_variants": 5284,
+    "total_multilingual_targets": 3963,
+    "total_fingerspelling_records": 30,
+    "split_counts": {
+      "train": 898,
+      "test": 216,
+      "validation": 177,
+      "ambiguity_challenge": 18,
+      "compositional_challenge": 12
+    }
+  },
+  "metrics_summary": {
+    "colab_c3_lr_offline_flutter": {
+      "accuracy": 0.9306,
+      "macro_precision": 0.9504,
+      "macro_recall": 0.9258,
+      "macro_f1": 0.9324,
+      "weighted_f1": 0.93,
+      "long_seq_4_10_acc": 0.9313,
+      "latency_ms": 0.0262
+    },
+    "colab_c3_svm_best_val": {
+      "val_macro_f1": 0.8568,
+      "accuracy": 0.9213,
+      "macro_precision": 0.9461,
+      "macro_recall": 0.9176,
+      "macro_f1": 0.9238,
+      "weighted_f1": 0.9197,
+      "long_seq_4_10_acc": 0.9125,
+      "latency_ms": 0.0431
+    },
+    "compositional_test_n216": {
+      "slot_f1": 0.9974,
+      "concept_preservation": 0.9864,
+      "relation_accuracy": 0.8287
+    },
+    "compositional_holdout_n12": {
+      "lr_c3_intent_acc": 0.75,
+      "svm_c3_intent_acc": 0.75,
+      "slot_f1": 0.9951,
+      "concept_preservation": 0.9504,
+      "relation_accuracy": 0.6667
+    },
+    "fingerspelling_n30": {
+      "explicit_cases": 26,
+      "unsegmented_cases": 4,
+      "cer_explicit": 0.0,
+      "exact_match_explicit": 1.0,
+      "boundary_missing_clarification_rate": 1.0
+    },
+    "mixed_bisindo_sibi_test_n216": {
+      "MIXED_BISINDO_SIBI": {
+        "n": 117,
+        "lr_c3_acc": 0.9487,
+        "lr_c3_macro_f1": 0.9409,
+        "svm_c3_acc": 0.9402,
+        "svm_c3_macro_f1": 0.9295
+      },
+      "SIBI_ONLY": {
+        "n": 99,
+        "lr_c3_acc": 0.9091,
+        "lr_c3_macro_f1": 0.9124,
+        "svm_c3_acc": 0.899,
+        "svm_c3_macro_f1": 0.9069
+      }
+    },
+    "safety_gate": {
+      "threshold": 0.3,
+      "ambiguity_probes": 18,
+      "ambiguity_clarification_rate": 1.0,
+      "oov_probes": 15,
+      "oov_rejection_rate": 1.0,
+      "unsafe_translation_rate": 0.0
+    },
+    "multilingual_n228": {
+      "id": {
+        "n": 228,
+        "mean_bleu1": 0.4579,
+        "mean_chrf": 0.4654,
+        "context_leakage_rate": 0.0
+      },
+      "en": {
+        "n": 228,
+        "mean_bleu1": 0.4282,
+        "mean_chrf": 0.448,
+        "context_leakage_rate": 0.0
+      },
+      "ar_msa": {
+        "n": 228,
+        "mean_bleu1": 0.3252,
+        "mean_chrf": 0.3682,
+        "context_leakage_rate": 0.0
+      }
+    }
+  }
+}

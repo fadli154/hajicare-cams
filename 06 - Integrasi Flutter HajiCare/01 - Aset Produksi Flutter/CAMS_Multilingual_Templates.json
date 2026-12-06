@@ -1,0 +1,231 @@
+{
+  "speaker": {
+    "SELF": [
+      "Saya",
+      "I",
+      "أنا"
+    ],
+    "GROUP_EXCL": [
+      "Kami",
+      "We",
+      "نحن"
+    ],
+    "GROUP_INCL": [
+      "Kita",
+      "We",
+      "نحن"
+    ],
+    "THIRD_PERSON": [
+      "Dia",
+      "He/She",
+      "هو/هي"
+    ],
+    "IMPLICIT_SELF": [
+      "Saya",
+      "I",
+      "أنا"
+    ]
+  },
+  "states": {
+    "THIRSTY": [
+      "haus",
+      "thirsty",
+      "عطشان"
+    ],
+    "TIRED": [
+      "lelah",
+      "tired",
+      "متعب"
+    ],
+    "SICK": [
+      "sakit",
+      "sick",
+      "مريض"
+    ],
+    "DIZZY": [
+      "pusing",
+      "dizzy",
+      "أشعر بالدوار"
+    ],
+    "SHORT_OF_BREATH": [
+      "sesak napas",
+      "short of breath",
+      "أعاني من ضيق في التنفس"
+    ],
+    "HEALTHY": [
+      "sehat",
+      "healthy",
+      "بصحة جيدة"
+    ],
+    "WELL": [
+      "baik",
+      "well",
+      "بخير"
+    ],
+    "LOST": [
+      "tersesat",
+      "lost",
+      "تائه"
+    ],
+    "DEAF": [
+      "Tuli",
+      "Deaf",
+      "من الصم"
+    ]
+  },
+  "actions": {
+    "MINUM": [
+      "minum",
+      "drink",
+      "أشرب"
+    ],
+    "MAKAN": [
+      "makan",
+      "eat",
+      "آكل"
+    ],
+    "MANDI": [
+      "mandi",
+      "bathe",
+      "أستحم"
+    ],
+    "DUDUK": [
+      "duduk",
+      "sit down",
+      "أجلس"
+    ],
+    "BERDIRI": [
+      "berdiri",
+      "stand up",
+      "الوقوف"
+    ],
+    "BANTU": [
+      "tolong bantu",
+      "please help",
+      "من فضلك ساعدني"
+    ],
+    "TUNGGU": [
+      "sedang menunggu",
+      "waiting for",
+      "أنتظر"
+    ],
+    "BERHENTI": [
+      "berhenti",
+      "stop",
+      "تتوقف"
+    ],
+    "WUDHU": [
+      "berwudhu",
+      "perform ablution",
+      "أتوضأ"
+    ],
+    "SHALAT": [
+      "shalat",
+      "pray",
+      "أصلي"
+    ]
+  },
+  "objects": {
+    "AIR": [
+      "air",
+      "water",
+      "الماء"
+    ],
+    "KOPI": [
+      "kopi",
+      "coffee",
+      "القهوة"
+    ],
+    "OBAT": [
+      "obat",
+      "medicine",
+      "الدواء"
+    ],
+    "NAFAS": [
+      "napas",
+      "breath",
+      "التنفس"
+    ],
+    "BUS": [
+      "bus",
+      "bus",
+      "الحافلة"
+    ],
+    "ARAH": [
+      "arah",
+      "direction",
+      "اتجاه"
+    ],
+    "JALAN": [
+      "jalan",
+      "road",
+      "الطريق"
+    ]
+  },
+  "locations": {
+    "HOTEL": [
+      "hotel",
+      "hotel",
+      "الفندق"
+    ],
+    "KAMAR": [
+      "kamar",
+      "room",
+      "الغرفة"
+    ],
+    "MASJID": [
+      "masjid",
+      "mosque",
+      "المسجد"
+    ],
+    "RUMAH": [
+      "penginapan",
+      "lodging",
+      "السكن"
+    ]
+  },
+  "actors": {
+    "DOKTER": [
+      "dokter",
+      "doctor",
+      "طبيب"
+    ],
+    "POLISI": [
+      "polisi",
+      "police",
+      "الشرطة"
+    ],
+    "PENDAMPING": [
+      "pendamping",
+      "companion",
+      "المرافق"
+    ]
+  },
+  "social": {
+    "HALO": [
+      "Halo",
+      "Hello",
+      "مرحباً"
+    ],
+    "APA_KABAR": [
+      "Apa kabar",
+      "How are you",
+      "كيف حالك"
+    ],
+    "TERIMA_KASIH": [
+      "Terima kasih",
+      "Thank you",
+      "شكراً"
+    ],
+    "TERIMA": [
+      "Terima",
+      "Thank",
+      "شكراً"
+    ],
+    "KASIH": [
+      "kasih",
+      "you",
+      "لك"
+    ]
+  }
+}

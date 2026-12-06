@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CAMS HajiCare V4 Full Flutter Input/Output Contract",
+  "version": "4.0.0-full-colab",
+  "assets_required_in_hajicare": [
+    "assets/cams/cams_v4_offline_weights_colab.json",
+    "assets/cams/CAMS_Token_To_ID_Mapping.json",
+    "assets/cams/CAMS_Semantic_Parser_Rules.json",
+    "assets/cams/CAMS_Multilingual_Templates.json"
+  ],
+  "input_contract": {
+    "dart_method": "CamsNlpEngine.translate(...)",
+    "required": [
+      "glossTokens",
+      "location",
+      "interlocutorRole"
+    ],
+    "properties": {
+      "glossTokens": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "location": {
+        "type": "string"
+      },
+      "interlocutorRole": {
+        "type": "string"
+      },
+      "minCameraConf": {
+        "type": "number",
+        "default": 0.85,
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      "mode": {
+        "enum": [
+          "STANDARD_GLOSS",
+          "EXPLICIT_FINGERSPELLING_MODE"
+        ],
+        "default": "STANDARD_GLOSS"
+      }
+    }
+  },
+  "output_contract": {
+    "dart_class": "CamsResult",
+    "required": [
+      "decision",
+      "intent",
+      "confidence",
+      "normalizedTokens"
+    ],
+    "properties": {
+      "decision": {
+        "enum": [
+          "proceedTranslate",
+          "requestClarification",
+          "rejectOov"
+        ]
+      },
+      "intent": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      },
+      "normalizedTokens": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "canonicalConceptIds": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "oovTokens": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "fingerspelledNames": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "idC0": {
+        "type": "string"
+      },
+      "idC3": {
+        "type": "string"
+      },
+      "enText": {
+        "type": "string"
+      },
+      "arText": {
+        "type": "string"
+      },
+      "reason": {
+        "type": "string"
+      }
+    }
+  }
+}
