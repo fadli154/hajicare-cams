@@ -34,5 +34,5 @@
 
 | Nama Berkas | Lokasi File (`Path`) | Struktur Utama | Kegunaan Singkat (1 Kalimat) |
 | :--- | :--- | :--- | :--- |
-| `HajiCare_CAMS_v4_Colab_AutoSave_Drive.ipynb` | `03 - Notebook Google Colab/HajiCare_CAMS_v4_Colab_AutoSave_Drive.ipynb` | 15 cells (Tahap 1-6 + form interaktif) | Notebook Colab utama untuk pelatihan, evaluasi C0-C3, visualisasi, dan ekspor bobot JSON. |
+| `hajicare_cams.ipynb` | `03 - Notebook Google Colab/hajicare_cams.ipynb` | 15 cells (Tahap 1-6 + form interaktif) | Notebook Colab utama untuk pelatihan, evaluasi C0-C3, visualisasi, dan ekspor bobot JSON. |
 | `CAMS_Utterances_v4.csv` | `02 - Dataset/03 - Kalimat dan Token Komposisional/CAMS_Utterances_v4.csv` | 1.321 baris x 21 kolom | Tabel induk kalimat gloss v4 Full beserta split bebas kebocoran. |

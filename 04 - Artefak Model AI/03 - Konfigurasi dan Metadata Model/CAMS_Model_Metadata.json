@@ -1,7 +1,7 @@
 {
   "system_name": "CAMS — Context-Aware Multilingual Sign Language Gloss-to-Text (HajiCare)",
   "version": "4.0.0-full-colab",
-  "training_environment": "Google Colab (HajiCare_CAMS_v4_Colab_AutoSave_Drive.ipynb, scikit-learn 1.6.1, SEED=42)",
+  "training_environment": "Google Colab (hajicare_cams.ipynb, scikit-learn 1.6.1, SEED=42)",
   "dataset_summary": {
     "total_utterances": 1321,
     "total_token_rows": 5676,

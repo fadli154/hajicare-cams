@@ -1,0 +1,11 @@
+name: cams_hajicare_engine
+description: Reference snapshot of CAMS v4 offline Flutter NLP engine from HajiCare.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter

@@ -2,7 +2,7 @@
   "model_version": "4.0.0-full-colab",
   "intent_confidence_threshold": 0.3,
   "min_camera_confidence": 0.5,
-  "threshold_selection_source": "HajiCare_CAMS_v4_Colab_AutoSave_Drive.ipynb (cams_v4_offline_weights_colab.json)",
+  "threshold_selection_source": "hajicare_cams.ipynb (cams_v4_offline_weights_colab.json)",
   "oov_policy": "REJECT_OOV",
   "single_token_policy": "REQUEST_CLARIFICATION",
   "fingerspelling_missing_boundary_policy": "REQUEST_CLARIFICATION",

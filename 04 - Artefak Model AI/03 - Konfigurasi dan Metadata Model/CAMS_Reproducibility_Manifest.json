@@ -2,14 +2,14 @@
   "random_seed": 42,
   "dataset_version": "CAMS_Dataset_v4_Expanded",
   "artifacts_sha256": {
-    "01 - Model Klasifikasi Colab/cams_v4_best_model_colab.joblib": "55ceba398b60bf81a72aa94a8e25790c65f825e4d77ec4cea0cb1138a7ae00d0",
-    "01 - Model Klasifikasi Colab/cams_v4_offline_weights_colab.json": "185eb350dfa38a0156392ab6640803afcddd80981640393fcc93a6b0f010604b",
+    "01 - Model Klasifikasi Colab/cams_v4_best_model_colab.joblib": "dbdf144356d5b7a125b4632b91daffa2f9dab00d222ddfbf7b72c83fe05ba090",
+    "01 - Model Klasifikasi Colab/cams_v4_offline_weights_colab.json": "2e02ab840dec4cbb368e86cb00b9bc0996a680907f01a8118e08ee665eb7877d",
     "02 - Aturan Parser, Template, dan Safety Gate/CAMS_Canonical_Frames.json": "d02ccce86d99b398535c81d8dbd17d0bb780476867c9c7fca5e6d43f9825ceac",
     "02 - Aturan Parser, Template, dan Safety Gate/CAMS_Multilingual_Templates.json": "cf2a01e44f0d0198f9d763b99e77e7694aef9105ebae7d4ce8b1c0c827587c3b",
-    "02 - Aturan Parser, Template, dan Safety Gate/CAMS_Safety_Config.json": "c1f738d9607df636421af3a5d4d123969d8b2a1303a6556c99c5025ea5f8d2e6",
+    "02 - Aturan Parser, Template, dan Safety Gate/CAMS_Safety_Config.json": "a2fb250c32ed22b9b162cf23cc4081f7e158ac98824158d07eef33fe31f3d052",
     "02 - Aturan Parser, Template, dan Safety Gate/CAMS_Semantic_Parser_Rules.json": "e13e7b55a84d21884ea3f90152c6489abc55fe979f1ce5c1addbf6af03f67f80",
     "03 - Konfigurasi dan Metadata Model/CAMS_Canonical_Mapping.json": "20bdd3af2db4b68bf25c8021835deb2c28b16a9a294b525eae338981046b74b7",
-    "03 - Konfigurasi dan Metadata Model/CAMS_Model_Metadata.json": "696e8e8237cc5f1db4b2adf6a109e8839f1588a2af36c0dc424732422ad2bb16",
+    "03 - Konfigurasi dan Metadata Model/CAMS_Model_Metadata.json": "dc843e9ea6988ca7cad4896ce00ed90a417b87b147a3112931230adeb7e22056",
     "03 - Konfigurasi dan Metadata Model/CAMS_Selected_Model_Config.json": "3fe09e921098e6c5d6890a5bc0b8b3b205fca32f012fd32261fef3d95c2c1c7a",
     "03 - Konfigurasi dan Metadata Model/CAMS_Token_To_ID_Mapping.json": "1a28f8dc5cf44d9fbbb774c1dc38fef6a86e675d422b2ef3862d18799014ae6e"
   }
